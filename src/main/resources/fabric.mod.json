@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "freshy-esp",
+    "version": "1.0.0",
+    "name": "Freshy ESP Menu",
+    "description": "Client-only ESP menu (single-player) with live diagram preview. Intended for single-player use.",
+    "authors": [
+        "Freshy"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.freshy.esp.client.FreshyClientInit"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.14.0",
+        "fabric": "*"
+    }
+}

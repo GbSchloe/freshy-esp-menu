@@ -1,0 +1,25 @@
+{
+    "keybind": "KEY_T",
+    "open_key": "CONTROL+T",
+    "box_color": [
+        255,
+        0,
+        0,
+        200
+    ],
+    "name_color": [
+        255,
+        255,
+        255,
+        255
+    ],
+    "distance_color": [
+        200,
+        200,
+        200,
+        255
+    ],
+    "box_type": "outline",
+    "max_distance": 200.0,
+    "per_player_enabled": true
+}

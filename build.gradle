@@ -1,0 +1,35 @@
+plugins {
+    id 'fabric-loom' version '1.2.9'
+    id 'maven-publish'
+}
+
+group = 'com.freshy'
+version = '1.0.0'
+archivesBaseName = 'freshy-esp-menu'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.terraformersmc.com/releases' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.4'
+    mappings 'net.fabricmc:yarn:1.21.4+build.7:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.14.23'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.86.0+1.21.4'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+loom {
+    // keep defaults; adjust if your environment demands it
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
